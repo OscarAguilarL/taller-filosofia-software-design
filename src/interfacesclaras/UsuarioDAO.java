@@ -9,6 +9,7 @@ public interface UsuarioDAO {
 
     Usuario getOne(int codigo);
 
+    @SuppressWarnings("rawtypes")
     List getAll();
 
     void modificar(Usuario usuarioActualizado);
